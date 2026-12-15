@@ -71,6 +71,9 @@
       "@oclif/plugin-not-found",
       "@oclif/plugin-version"
     ],
+    "macos": {
+      "identifier": "com.lppx.compsharex"
+    },
     "topicSeparator": " ",
     "topics": {
       "config": {
